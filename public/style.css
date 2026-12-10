@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #1f2a33;
+  background-color: #f1f7f9;
+}
+
+/* Centred reading width */
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.2;
+  color: #1d5f6e;
+}
+
+a {
+  color: #1d5f6e;
+  font-weight: bold;
+}
+
+a:hover,
+a:focus {
+  color: #c4562a;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+/* Header */
+.site-header {
+  background-color: #2b7a8c;
+  padding: 1rem 0;
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.logo {
+  color: #ffffff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.4rem;
+  text-decoration: none;
+}
+
+.nav-list {
+  display: flex;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-list a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.nav-list a:hover,
+.nav-list a:focus,
+.nav-list a[aria-current="page"] {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+.logo:hover,
+.logo:focus {
+  color: #ffffff;
+}
+
+/* Main content */
+main {
+  padding-top: 1.5rem;
+  padding-bottom: 2rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  margin-top: 0;
+}
+
+/* Service cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  margin-top: 0;
+  font-size: 1.15rem;
+}
+
+.card p {
+  margin-bottom: 0;
+}
+
+.hours {
+  padding-left: 1.25rem;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #1f2a33;
+  color: #dbe6ea;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  margin: 0.25rem 0;
+}
