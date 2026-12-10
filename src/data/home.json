@@ -1,15 +1,34 @@
 {
-  "heading": "Corner Laundry",
-  "tagline": "Fresh, folded and ready the same day.",
-  "intro": "A friendly local laundromat in Surry Hills. Drop off your washing in the morning and pick it up folded in the afternoon, or use our machines yourself.",
+  "heading": "Corner Laundry Test",
+  "tagline": "Always Fresh, folded and ready the same day.",
+  "intro": "A friendly local laundromat in Surry Hills. Drop off your washing in the morning and pick it up folded in the afternoon, or use our machines yourself! Test!",
+  "photo": "/shopfront.webp",
   "services": [
-    { "name": "Self-service washers and dryers", "description": "Card-operated machines in all sizes, ready when you are." },
-    { "name": "Same-day wash and fold", "description": "Drop off by 10am, collect by 5pm, washed, dried and folded." },
-    { "name": "Ironing", "description": "Shirts and trousers pressed and returned on hangers." },
-    { "name": "Doonas and blankets", "description": "Large-load machines for bulky bedding, washed and dried in one visit." }
+    {
+      "name": "Self-service washers and dryers",
+      "description": "Card-operated machines in all sizes, ready when you are."
+    },
+    {
+      "name": "Same-day wash and fold",
+      "description": "Drop off by 10am, collect by 5pm, washed, dried and folded."
+    },
+    {
+      "name": "Ironing",
+      "description": "Shirts and trousers pressed and returned on hangers."
+    },
+    {
+      "name": "Doonas and blankets",
+      "description": "Large-load machines for bulky bedding, washed and dried in one visit."
+    }
   ],
   "hours": [
-    { "days": "Monday to Friday", "times": "7am to 9pm" },
-    { "days": "Saturday and Sunday", "times": "8am to 8pm" }
+    {
+      "days": "Monday to Friday",
+      "times": "7am to 8pm"
+    },
+    {
+      "days": "Saturday and Sunday",
+      "times": "8am to 8pm"
+    }
   ]
 }
