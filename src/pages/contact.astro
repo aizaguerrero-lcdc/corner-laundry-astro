@@ -1,0 +1,28 @@
+---
+import Layout from "../layouts/Layout.astro";
+import home from "../data/home.json";
+---
+<Layout
+  title="Contact Corner Laundry | Surry Hills Laundromat"
+  description="Find Corner Laundry at Shop 2, 10 Example Lane, Surry Hills. Call 02 5550 1234 or email hello@cornerlaundry.example. Open 7 days."
+>
+  <h1>Contact us</h1>
+
+  <section>
+    <h2>Address</h2>
+    <p>Shop 2, 10 Example Lane, Surry Hills NSW 2010</p>
+  </section>
+
+  <section>
+    <h2>Phone and email</h2>
+    <p>Phone: <a href="tel:+61255501234">02 5550 1234</a></p>
+    <p>Email: <a href="mailto:hello@cornerlaundry.example">hello@cornerlaundry.example</a></p>
+  </section>
+
+  <section>
+    <h2>Opening hours</h2>
+    <ul class="hours">
+      {home.hours.map((h) => <li><strong>{h.days}:</strong> {h.times}</li>)}
+    </ul>
+  </section>
+</Layout>
