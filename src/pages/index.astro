@@ -1,11 +1,36 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Layout from "../layouts/Layout.astro";
+import ServiceCard from "../components/ServiceCard.astro";
+import home from "../data/home.json";
 ---
+<Layout
+  title="Corner Laundry | Same-Day Wash & Fold in Surry Hills"
+  description="Friendly Surry Hills laundromat with self-service machines, same-day wash and fold, ironing and doona cleaning. Open 7 days. Call 02 5550 1234."
+>
+  <section class="hero">
+    <h1>{home.heading}</h1>
+    <p class="tagline">{home.tagline}</p>
+    <img
+      src="/shopfront.webp"
+      alt="Illustration of the Corner Laundry shopfront: a brick building with a green and white striped awning, four front-loading washing machines in the window and a green door"
+      width="720"
+      height="480"
+    >
+    <p>{home.intro}</p>
+  </section>
 
-<Layout>
-	<Welcome />
+  <section>
+    <h2>Services</h2>
+    <div class="card-grid">
+      {home.services.map((s) => <ServiceCard name={s.name} description={s.description} />)}
+    </div>
+  </section>
+
+  <section>
+    <h2>Opening hours</h2>
+    <ul class="hours">
+      {home.hours.map((h) => <li><strong>{h.days}:</strong> {h.times}</li>)}
+    </ul>
+    <p><a href="/contact">Find us and get in touch</a></p>
+  </section>
 </Layout>
